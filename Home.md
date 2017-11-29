@@ -13,7 +13,7 @@
 ### [Тестирование](https://github.com/ChinarevaEV/Proektire_arh_progr-_obesp/wiki/%D0%A2%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
 ### [Выводы](https://github.com/ChinarevaEV/Proektire_arh_progr-_obesp/wiki/%D0%92%D1%8B%D0%B2%D0%BE%D0%B4%D1%8B)
 
-### [Видео демонстрация](https://yadi.sk/i/NeO52e8S3PzLxa)
+
 
 
 
